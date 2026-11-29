@@ -36,12 +36,17 @@ Small, independent scripts from my TrueNAS homelab: **lan-guard** blocks admin-o
 
 `Bash` `Python` `TrueNAS` `iptables` `ZFS`
 
+### [TrueNAS SMART self-test scheduler](https://github.com/EmaLau/truenas-smart-selftest)
+
+TrueNAS 25.10 dropped S.M.A.R.T. test scheduling from the UI: this script brings it back with three cron jobs. Weekly short tests, **one long test a day on a different disk** over the month, Telegram alerts on failed or aborted tests and growing defect counters. Disks tracked by serial number; unit tests on real `smartctl -j` outputs.
+
+`Python` `TrueNAS` `smartctl`
+
 ## In the works
 
 Tools from my homelab, being cleaned up for release:
 
 - **TrueNAS AutoUpdate** — nightly app updates with automatic rollback
-- **SMART self-test scheduler** for TrueNAS 25.10
 
 ## Tech I use
 
